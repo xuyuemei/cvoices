@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="C-Voices">
+  <defs>
+    <linearGradient id="ink" x1="20%" y1="0%" x2="75%" y2="100%">
+      <stop stop-color="#208AFF"/>
+      <stop offset="1" stop-color="#193ED5"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ink)" d="M81.7 19.7A44 44 0 0 0 16 78.2L12 93Q11 97 15 96L37 90.6A44 44 0 0 0 81.7 76.3L64.85 62.14A22 22 0 1 1 64.85 33.86Z"/>
+  <path fill="#FF8626" d="M52 38H68L59 54Q56 59 51 59H36L45 43Q48 38 52 38ZM81 38H97L88 54Q85 59 80 59H65L74 43Q77 38 81 38Z"/>
+</svg>
